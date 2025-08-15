@@ -1,0 +1,41 @@
+/*  page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #d9dee4;
+}
+
+/* Navbar brand font */
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.4rem;
+}
+
+/* Banner section */
+.bg-primary {
+    background: linear-gradient(135deg, #505458, #d5dae0);
+}
+
+/* About Us section */
+.container h2 {
+    font-weight: bold;
+    color: #020205;
+}
+
+/* Form styling */
+form {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: #000203;
+    border-color: #004080;
+}
+
+.btn-primary:hover {
+    background-color: #0066cc;
+    border-color: #0066cc;
+}
